@@ -1,6 +1,6 @@
-# Cardputer ADV boilerplate
+# Cardputer ADV Notebook
 
-PlatformIO and Arduino starter for the **M5Stack Cardputer ADV only**. It contains a small hardware diagnostics application, pinned M5Stack libraries, release packaging, tests, and ADV-specific hardware documentation. It stores no credentials or persistent settings and does not format the SD card.
+Project scaffolded from the Cardputer ADV boilerplate for the **M5Stack Cardputer ADV only**. It currently runs the template's hardware diagnostics application. Notebook features have not been implemented yet. The project includes pinned M5Stack libraries, release packaging, tests, and ADV-specific hardware documentation. It stores no credentials or persistent settings and does not format the SD card.
 
 ## Get started
 

@@ -1,5 +1,7 @@
 # Validation status (2026-12-10)
 
+This notebook repository was generated from the ADV boilerplate template. The measurements below were made on that identical template firmware before generation; this new repository has not yet been independently built or tested on a physical device.
+
 **Verified interfaces:** The target is M5Stack Cardputer ADV only, with ESP32-S3FN8, 8 MB flash, no required PSRAM, TCA8418 keyboard, 240 × 135 ST7789V2 display, BMI270 IMU, ES8311 audio, and microSD. Pins and abstractions follow the stored ADV schematic, [hardware notes](hardware.md), [pinout](pinout.md), and pinned M5Cardputer/M5Unified/M5GFX sources. All five official reference PDFs pass their recorded SHA-256 checksums. The upstream checkouts can be regenerated with `scripts/sync-reference.sh`.
 
 **Automated validation:** A fresh `scripts/bootstrap.sh` installed PlatformIO Core 6.1.18, espressif32 6.7.0, Arduino ESP32 2.0.16 and the pinned M5Stack libraries. `scripts/build.sh` succeeded without compiler warnings; the host Python emitted an urllib3/LibreSSL warning during PlatformIO startup. Static RAM use is 48,504 bytes (14.8% of 327,680) and program storage is 1,001,369 bytes (31.8% of the 3,145,728-byte app partition). `scripts/test.sh` passes three tests, including same-count key transitions and ADV arrow mapping. `actionlint` accepts the release workflow. `scripts/package.sh`, `scripts/verify.sh`, and SHA-256 verification pass; packaging checks the built partition table and resolved flash offsets.
