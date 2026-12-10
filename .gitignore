@@ -1,0 +1,11 @@
+.pio/
+.pio-core/
+.venv/
+dist/
+reference/upstream/
+__pycache__/
+*.pyc
+.DS_Store
+.env*
+secrets.h
+.esptool-venv/
